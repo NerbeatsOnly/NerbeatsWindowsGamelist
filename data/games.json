@@ -91,6 +91,87 @@
     "cover": "covers/pc/control.jpg",
     "favorite": false
   },
+
+{
+    "title": "control resonant",
+    "platform": "PC",
+    "size": 106,
+    "cover": "covers/pc/control resonant.jpg",
+    "favorite": false
+  },
+
+   {
+    "title": "dantes inferno",
+    "platform": "PC",
+    "size": 5,
+    "cover": "covers/pc/dantes inferno.jpg",
+    "favorite": false
+  },
+
+   {
+    "title": "diablo III",
+    "platform": "PC",
+    "size": 35,
+    "cover": "covers/pc/diablo III.jpg",
+    "favorite": false
+  },
+
+   {
+    "title": "helldivers II",
+    "platform": "PC",
+    "size": 23,
+    "cover": "covers/pc/helldivers ii.jpg",
+    "favorite": false
+  },
+
+   {
+    "title": "mario kart world",
+    "platform": "PC",
+    "size": 23,
+    "cover": "covers/pc/mario kart world.jpg",
+    "favorite": false
+  },
+
+   {
+    "title": "phantom blade zero",
+    "platform": "PC",
+    "size": 145,
+    "cover": "covers/pc/phantom blade zero.jpg",
+    "favorite": false
+  },
+
+   {
+    "title": "star wars galactic racer",
+    "platform": "PC",
+    "size": 37,
+    "cover": "covers/pc/star wars galactic racer.jpg",
+    "favorite": false
+  },
+
+   {
+    "title": "the last guardian",
+    "platform": "PC",
+    "size": 13,
+    "cover": "covers/pc/the last guardian.jpg",
+    "favorite": false
+  },
+
+   {
+    "title": "the legend of zelda ocarina of time",
+    "platform": "PC",
+    "size": 25,
+    "cover": "covers/pc/the legend of zelda ocarina of time.jpg",
+    "favorite": false
+  },
+
+   {
+    "title": "ufc 3",
+    "platform": "PC",
+    "size": 23,
+    "cover": "covers/pc/ufc 3.jpg",
+    "favorite": false
+  },
+
   {
     "title": "crash bandicoot 4",
     "platform": "PC",
