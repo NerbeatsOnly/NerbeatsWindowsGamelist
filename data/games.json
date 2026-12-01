@@ -505,6 +505,14 @@
   },
 
   {
+    "title": "fc 27",
+    "platform": "PC",
+    "size": 62,
+    "cover": "covers/pc/fc 27.jpg",
+    "favorite": false
+  },
+
+  {
     "title": "farcry 5",
     "platform": "PC",
     "size": 90,
