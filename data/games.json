@@ -1462,6 +1462,22 @@
     "favorite": false
   },
 
+   {
+    "title": "god of war ascension",
+    "platform": "PC",
+    "size": 38,
+    "cover": "covers/pc/god of war ascension.jpg",
+    "favorite": false
+  },
+
+   {
+    "title": "attack on titan 3",
+    "platform": "PC",
+    "size": 118,
+    "cover": "covers/pc/attack on titan 3.jpg",
+    "favorite": false
+  },
+
     {
     "title": "infamous second son",
     "platform": "PC",
