@@ -1455,6 +1455,14 @@
   },
 
   {
+    "title": "END OF ABYSS",
+    "platform": "PC",
+    "size": 5,
+    "cover": "covers/pc/END OF ABYSS.jpg",
+    "favorite": false
+  },
+
+  {
     "title": "god of war 3 remastered",
     "platform": "PC",
     "size": 46,
